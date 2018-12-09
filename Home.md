@@ -6,5 +6,6 @@
 * C/C++/Arduino: `:pager:` 📟 
 
 # Color Styles
-* <span style="color: #06f;">Test</span>
-* <font color="#0066ff">Test2</font>
+* ![#0066ff](https://placehold.it/15/0066ff/000000?text=+) `#0066ff`
+* ![#0066ff](https://placehold.it/15/0066ff/000000?text=+) `#0066ff`
+* ![#0066ff](https://placehold.it/15/0066ff/000000?text=+) `#0066ff`
