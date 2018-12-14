@@ -1,9 +1,10 @@
 # GitHub
 ## Commit emojis
-* Electron: `:zap:` ⚡️ 
-* Python: `:snake:` 🐍 
-* HTML / CSS / JavaScript: `:memo:` 📝 
-* C/C++/Arduino: `:pager:` 📟 
+* ⚡️ Electron: `:zap:` 
+* 🐍 Python: `:snake:`
+* 📝 HTML / CSS / JavaScript: `:memo:`
+* 📟 C/C++/Arduino: `:pager:`
+* :wavy_dash: Changes, which affect all modules, like message format: `:wavy_dash:` 
 
 # Color Palette
 * ![#0066ff](https://placehold.it/15/0066ff/000000?text=+) `#0066ff`
